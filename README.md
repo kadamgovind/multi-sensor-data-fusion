@@ -767,8 +767,8 @@ Kalman Tracking              ✅
 Tracking Visualization       ✅
 Risk Analysis                ✅
 Streamlit Dashboard          ✅
-Documentation                🔄
-GitHub Presentation          🔄
+Documentation                ✅
+GitHub Presentation          ✅
 
 ---
 
@@ -796,7 +796,7 @@ Govind Kadam
 
 Computer Science / AI & ML Project Portfolio
 
-GitHub: "<YOUR_GITHUB_PROFILE_URL>"
+GitHub: "https://github.com/kadamgovind"
 
 ---
 
